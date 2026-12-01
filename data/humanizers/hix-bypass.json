@@ -9,6 +9,13 @@
   },
   "points": [
     {
+      "cycle": "December 2026",
+      "composite": 85.4,
+      "bypass_rate": 0.88,
+      "results_only": true,
+      "methodology_version": "2.0.0-results-only"
+    },
+    {
       "cycle": "November 2026",
       "composite": 86.4,
       "bypass_rate": 0.89,

@@ -6,6 +6,17 @@ with the rationale from the admin-side change log.
 
 ---
 
+## December 2026 (published 2026-12-01)
+
+Results-only cycle under methodology stamp `2.0.0-results-only`. No methodology or scoring changes since November 2026.
+
+- Rankings published for 24 tools; raw data not included, so this cycle is **not independently reproducible**.
+- Each composite is the equal-weight mean of the five dimension scores; tools are ranked by it (HIX Bypass and Phrasly tie at 85.4; submitted order kept).
+
+📦 [Results](data/cycles/December%202026/)
+
+---
+
 ## November 2026 (published 2026-11-02)
 
 Results-only cycle under methodology stamp `2.0.0-results-only`. Replaces the October 2026 results-only cycle.

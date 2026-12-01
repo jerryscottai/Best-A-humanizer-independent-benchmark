@@ -3,39 +3,39 @@
 **The best AI humanizers, ranked by a monthly benchmark.** This benchmark measures how well each AI humanizer bypasses the major AI detectors (GPTZero, Originality.ai, Copyleaks, Winston AI, and ZeroGPT) while preserving the original meaning and readability. We pay for every tool ourselves and run each one by hand on the most undetectable setting it advertises; there are no affiliate deals and no vendor-supplied numbers. For the June–August 2026 cycles, every input, every humanized output, every detector verdict, and the scoring code itself is published in this repository, so anyone can reproduce those rankings from scratch.
 
 <!-- RANKINGS:START -->
-## 🏆 Best AI humanizers: November 2026
+## 🏆 Best AI humanizers: December 2026
 
 | # | AI humanizer | Score / 100 | Detector bypass | Meaning | Natural writing | Consistency | Factual reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | GPTHuman AI | 97.2 | 99% | 97% | 96% | 96% | 98% |
-| 2 | Undetectable.ai | 89.0 | 91% | 89% | 88% | 87% | 90% |
-| 3 | WriteHuman | 88.2 | 88% | 91% | 89% | 86% | 87% |
-| 4 | StealthGPT | 88.0 | 93% | 86% | 90% | 84% | 87% |
-| 5 | HIX Bypass | 86.4 | 89% | 87% | 85% | 85% | 86% |
-| 6 | BypassGPT | 86.4 | 94% | 83% | 85% | 86% | 84% |
-| 7 | Stealth Writer | 84.8 | 84% | 87% | 88% | 81% | 84% |
-| 8 | Phrasly | 84.4 | 85% | 86% | 85% | 84% | 82% |
-| 9 | Humanize AI Pro | 82.2 | 86% | 80% | 85% | 79% | 81% |
-| 10 | GPTinf | 80.8 | 85% | 79% | 81% | 77% | 82% |
-| 11 | Grammarly | 80.4 | 65% | 85% | 82% | 84% | 86% |
-| 12 | Humbot | 80.2 | 80% | 82% | 80% | 81% | 78% |
-| 13 | SupWriter | 78.2 | 78% | 79% | 82% | 75% | 77% |
-| 14 | Twixify | 77.0 | 83% | 76% | 78% | 73% | 75% |
-| 15 | Uncheck AI | 76.6 | 76% | 80% | 77% | 76% | 74% |
-| 16 | BypassAI | 75.4 | 79% | 73% | 75% | 74% | 76% |
-| 17 | Undetected.ai | 74.0 | 77% | 74% | 76% | 71% | 72% |
-| 18 | ReHumanize | 73.6 | 73% | 77% | 73% | 72% | 73% |
-| 19 | AI Humanize io | 71.6 | 74% | 71% | 74% | 69% | 70% |
-| 20 | Humaniser | 71.0 | 71% | 73% | 72% | 68% | 71% |
-| 21 | AIUndetectable | 69.8 | 72% | 69% | 70% | 70% | 68% |
-| 22 | StealthBypass | 68.6 | 70% | 68% | 69% | 67% | 69% |
-| 23 | Penlify | 67.6 | 68% | 70% | 67% | 66% | 67% |
-| 24 | Super Humanizer | 66.0 | 67% | 66% | 68% | 64% | 65% |
+| 1 | GPTHuman AI | 97.8 | 99% | 98% | 97% | 97% | 98% |
+| 2 | WriteHuman | 89.0 | 89% | 91% | 90% | 87% | 88% |
+| 3 | Undetectable.ai | 88.0 | 90% | 88% | 87% | 86% | 89% |
+| 4 | BypassGPT | 87.2 | 94% | 84% | 86% | 87% | 85% |
+| 5 | StealthGPT | 87.0 | 92% | 85% | 89% | 83% | 86% |
+| 6 | HIX Bypass | 85.4 | 88% | 86% | 84% | 84% | 85% |
+| 7 | Phrasly | 85.4 | 86% | 87% | 86% | 85% | 83% |
+| 8 | Stealth Writer | 83.8 | 83% | 86% | 87% | 80% | 83% |
+| 9 | Grammarly | 81.4 | 66% | 86% | 83% | 85% | 87% |
+| 10 | Humanize AI Pro | 81.2 | 85% | 79% | 84% | 78% | 80% |
+| 11 | GPTinf | 79.8 | 84% | 78% | 80% | 76% | 81% |
+| 12 | Humbot | 79.2 | 79% | 81% | 79% | 80% | 77% |
+| 13 | SupWriter | 77.2 | 77% | 78% | 81% | 74% | 76% |
+| 14 | Twixify | 76.0 | 82% | 75% | 77% | 72% | 74% |
+| 15 | Uncheck AI | 75.6 | 75% | 79% | 76% | 75% | 73% |
+| 16 | BypassAI | 74.4 | 78% | 72% | 74% | 73% | 75% |
+| 17 | Undetected.ai | 73.0 | 76% | 73% | 75% | 70% | 71% |
+| 18 | ReHumanize | 72.6 | 72% | 76% | 72% | 71% | 72% |
+| 19 | AI Humanize io | 70.6 | 73% | 70% | 73% | 68% | 69% |
+| 20 | Humaniser | 70.0 | 70% | 72% | 71% | 67% | 70% |
+| 21 | AIUndetectable | 68.8 | 71% | 68% | 69% | 69% | 67% |
+| 22 | StealthBypass | 67.6 | 69% | 67% | 68% | 66% | 68% |
+| 23 | Penlify | 66.6 | 67% | 69% | 66% | 65% | 66% |
+| 24 | Super Humanizer | 65.0 | 66% | 65% | 67% | 63% | 64% |
 
-_Scores are the equal-weight mean of the five dimensions ([`leaderboard.json`](data/cycles/November%202026/leaderboard.json)). 
+_Scores are the equal-weight mean of the five dimensions ([`leaderboard.json`](data/cycles/December%202026/leaderboard.json)). December 2026 is a results-only cycle and is not independently reproducible._
 <!-- RANKINGS:END -->
 
-**GPTHuman AI holds the top spot for November 2026**, ahead of Undetectable.ai and WriteHuman. The field-test notes below are from the August 2026 cycle.
+**GPTHuman AI holds the top spot for December 2026**, ahead of WriteHuman and Undetectable.ai. The field-test notes below are from the August 2026 cycle.
 
 ### August 2026 field test
 
